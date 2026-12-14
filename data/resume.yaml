@@ -58,12 +58,12 @@ experience:
     achievements:
       - >-
         Ведущий разработчик интерфейса системы бронирования отеля Radisson
-        (Nuxt 4, TypeScript, Nuxt UI и PrimeVue; booking.ukraina-hotel.ru): поиск
-        и выбор номеров, тарифы, мультибронирование, оплата, многоязычность на
-        @nuxtjs/i18n. 363 из 428 коммитов репозитория мои.
+        (Nuxt 4, TypeScript, Nuxt UI и PrimeVue; booking.ukraina-hotel.ru, сервис
+        запущен): поиск номеров, тарифы, мультибронирование, оплата, многоязычность
+        на @nuxtjs/i18n. 363 из 428 коммитов мои.
       - >-
-        Веду систему бронирования гостиницы «Россия» на том же стеке
-        (russiahotel.ru, запуск в ближайшее время).
+        Запустил и веду систему бронирования гостиницы «Россия» на том же стеке
+        (russiahotel.ru).
       - >-
         Развиваю radisson-cruise.ru (Nuxt 2): каталог круизов, сезонные фиче-флаги,
         sitemap и robots, Яндекс.Карты и Метрика, правки в проде без регрессий.
@@ -123,6 +123,24 @@ experience:
     stack: [Vue.js, JavaScript, HTML5, CSS3, SCSS, Git]
 
 projects:
+  - slug: sc-shelkovskiy
+    name: ТРЦ «Щёлковский» — сайт комплекса
+    tagline: Каталог, афиша, схема этажей
+    role: ведущий фронтенд-разработчик
+    period: 2026
+    stack:
+      [Nuxt 4, Vue 3, TypeScript, Nitro, Nuxt UI, Pinia, Tailwind CSS, Vitest, Playwright, GitLab CI]
+    summary: >-
+      Сайт ТРЦ «Щёлковский»: каталог, афиша, схема этажей, парковки, формы;
+      данные из Laravel API.
+    results:
+      - >-
+        393 из 396 коммитов мои; 117 тестовых файлов Vitest и Playwright; сайт —
+        schelkovsky-trc.ru.
+    demo: https://schelkovsky-trc.ru/
+    code: https://github.com/MikeIv/SC_Shelkovskiy
+    featured: true
+
   - slug: nuxt4-full
     name: Nuxt4 Full — mini-SaaS на Nuxt 4
     tagline: Полный цикл на одном фреймворке
@@ -141,7 +159,7 @@ projects:
 
   - slug: radisson-booking
     name: Radisson — бронирование отеля
-    tagline: Номера, тарифы, оплата
+    tagline: 'Запущен: номера, тарифы, оплата'
     role: ведущий фронтенд-разработчик
     period: 2025–2026
     stack:
@@ -158,7 +176,7 @@ projects:
 
   - slug: rossiya-booking
     name: Гостиница «Россия» — бронирование
-    tagline: Сервис готовится к запуску
+    tagline: Запущен на russiahotel.ru
     role: ведущий фронтенд-разработчик
     period: 2026
     stack:
@@ -167,7 +185,7 @@ projects:
       Бронирование номеров гостиницы «Россия» на том же стеке, что и у Radisson:
       поиск и выбор номеров, тарифы, мультибронирование, оплата.
     results:
-      - Запуск в ближайшее время — сайт russiahotel.ru и репозиторий открыты.
+      - Сервис в продакшене, репозиторий открыт.
     demo: https://russiahotel.ru/
     code: https://github.com/MikeIv/nuxt-booking-app
     featured: true
@@ -187,24 +205,6 @@ projects:
       - Правки в проде без регрессий на живом трафике.
     demo: https://www.radisson-cruise.ru/
     code: https://github.com/MikeIv/radisson-cruise
-    featured: true
-
-  - slug: sc-shelkovskiy
-    name: ТРЦ «Щёлковский» — сайт комплекса
-    tagline: Каталог, афиша, схема этажей
-    role: ведущий фронтенд-разработчик
-    period: 2026
-    stack:
-      [Nuxt 4, Vue 3, TypeScript, Nitro, Nuxt UI, Pinia, Tailwind CSS, Vitest, Playwright, GitLab CI]
-    summary: >-
-      Сайт ТРЦ «Щёлковский»: каталог, афиша, схема этажей, парковки, формы;
-      данные из Laravel API.
-    results:
-      - >-
-        393 из 396 коммитов мои; 117 тестовых файлов Vitest и Playwright; сайт —
-        schelkovsky-trc.ru.
-    demo: https://schelkovsky-trc.ru/
-    code: https://github.com/MikeIv/SC_Shelkovskiy
     featured: true
 
   - slug: lk-assistant

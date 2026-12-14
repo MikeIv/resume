@@ -456,7 +456,7 @@ useHead({
 @media print {
   .page {
     max-width: none;
-    padding: 8mm 12mm;
+    padding: 6mm 12mm;
   }
 }
 </style>
