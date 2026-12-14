@@ -2,7 +2,7 @@
 # Правится руками, проверяется схемой shared/schema/resume.ts.
 meta:
   version: 1
-  updated: 2026-11-04
+  updated: 2026-12-14
   locale: ru-RU
 
 basics:
@@ -190,16 +190,20 @@ projects:
     featured: true
 
   - slug: sc-shelkovskiy
-    name: СК «Щёлковский» — сайт комплекса
-    tagline: Услуги, расписание, заявки
-    role: разработчик
+    name: ТРЦ «Щёлковский» — сайт комплекса
+    tagline: Каталог, афиша, схема этажей
+    role: ведущий фронтенд-разработчик
     period: 2026
-    stack: [Vue 3, Vite, TypeScript, Nuxt UI, SCSS]
+    stack:
+      [Nuxt 4, Vue 3, TypeScript, Nitro, Nuxt UI, Pinia, Tailwind CSS, Vitest, Playwright, GitLab CI]
     summary: >-
-      Услуги, расписание и формы заявок; адаптивная вёрстка под мобильные.
+      Сайт ТРЦ «Щёлковский»: каталог, афиша, схема этажей, парковки, формы;
+      данные из Laravel API.
     results:
-      - Демо на Vercel, исходники открыты.
-    demo: https://sc-shelkovskiy.vercel.app
+      - >-
+        393 из 396 коммитов мои; 117 тестовых файлов Vitest и Playwright; сайт —
+        schelkovsky-trc.ru.
+    demo: https://schelkovsky-trc.ru/
     code: https://github.com/MikeIv/SC_Shelkovskiy
     featured: true
 
